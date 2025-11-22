@@ -1,0 +1,68 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LaravelForum</title>
+    
+                                <link rel="stylesheet" href="http://127.0.0.1:8000/build/assets/app-ed73028b.css">
+                            <script type="module" src="http://127.0.0.1:8000/build/assets/app-6fe47cf2.js"></script>
+                <meta name="csrf-token" content="sGYANVN1OSdhvg52l7kdOByCu943sQVata8MIaxM">
+</head>
+<body>
+    <nav class="bg-gray-800 text-white">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center space-x-4">
+                <a href="/" class="font-extrabold text-xl">LaravelForum</a>
+                <form action="http://127.0.0.1:8000/search" method="GET" class="hidden md:block">
+                    <input id="search-input" name="q" value="" placeholder="Search topics and posts..." class="ml-4 rounded px-3 py-1 text-gray-800 w-72" />
+                </form>
+            </div>
+
+            <div class="flex items-center space-x-4">
+                                    <a href="/login" class="bg-transparent border border-gray-300 text-gray-200 px-3 py-1 rounded hover:bg-gray-700">Login</a>
+                    <a href="/register" class="ml-2 bg-blue-600 px-3 py-1 rounded hover:bg-blue-700">Register</a>
+                            </div>
+        </div>
+    </nav>
+
+    <!-- Create Topic Modal -->
+    <div id="create-topic-modal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center hidden">
+        <div class="bg-white rounded shadow-lg w-full max-w-2xl p-6">
+            <div class="flex items-center justify-between">
+                <h2 class="text-lg font-semibold">Create Topic</h2>
+                <button id="create-topic-close" class="text-gray-600">✕</button>
+            </div>
+            <div class="mt-4">
+                                    <p>Please <a href="/login" class="text-blue-600">login</a> to create a topic.</p>
+                            </div>
+        </div>
+    </div>
+
+    <main class="container py-6">
+                
+            <div class="flex items-center justify-between">
+        <h1 class="text-2xl font-bold">Topics</h1>
+        <div>
+                            <a href="/login" class="bg-blue-600 text-white px-3 py-1 rounded">Login to create</a>
+                    </div>
+    </div>
+
+    <div class="mt-4 space-y-3">
+                    <div class="bg-white border rounded p-4">
+                <a href="http://127.0.0.1:8000/topics/2" class="text-lg font-semibold text-gray-800">education</a>
+                <div class="text-sm text-gray-500">Posts: 0 • Updated: 4 minutes ago</div>
+            </div>
+                    <div class="bg-white border rounded p-4">
+                <a href="http://127.0.0.1:8000/topics/1" class="text-lg font-semibold text-gray-800">cricket</a>
+                <div class="text-sm text-gray-500">Posts: 2 • Updated: 30 minutes ago</div>
+            </div>
+            </div>
+
+    <div class="mt-4">
+        
+    </div>
+    </main>
+
+</body>
+</html>
